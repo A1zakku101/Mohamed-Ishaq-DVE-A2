@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Sky Corner | Projector &amp; Lamp</title>
+    <meta charset="utf-8">
+    <meta name="description" content="Projector and lamp">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link type="text/css" href="./styles.css" rel="stylesheet"/>
+  </head>
+  <body>
+    <header><div class="utility">Singapore / English</div>
+    <div class="mast"><a href="#product"><img src="brand.svg" alt="The North Face"></a>
+    <nav aria-label="Product navigation"><a href="#product">Equipment</a><a href="#studio">3D Studio</a><a href="#details">Product Details</a></nav>
+    <button class="bag" id="bag-open">Cart (<span id="count">0</span>)</button></div></header>
+    <main id="product"><p class="crumb">Equipment &nbsp; / &nbsp; Lighting &nbsp; / &nbsp; Sky Corner</p>
+    <div class="layout"><section class="gallery" id="studio" aria-label="Interactive 3D studio">
+    <div class="stage"><span class="stage-label">360° Studio</span>
+    <model-viewer src="DVE A2 LAST LAST STAND.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1" animation-name="Idle" animation-crossfade-duration="0" auto-rotate-delay="0" auto-rotate camera-orbit="15.3deg 74.74deg 1.827m" field-of-view="30deg">
+      <button class="Hotspot" slot="hotspot-1" data-surface="4 0 9 10 11 0.50000001 1e-08 0.49999999" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">Screen
+          </div>
+      </button><button class="Hotspot" slot="hotspot-2" data-surface="1 0 31179 31180 31181 0.43302169 0.56697345 4.86e-06" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">projector lens
+          </div>
+      </button><button class="Hotspot" slot="hotspot-3" data-surface="2 0 6246 6247 6248 0.333333 0.333333 0.333334" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">light module
+          </div>
+      </button>
+      <div class="progress-bar hide" slot="progress-bar">
+          <div class="update-bar"></div>
+      </div>
+      <button slot="ar-button" id="ar-button" hidden>
+          View in your space
+      </button>
+      <div id="ar-prompt">
+          <img src="ar_hand_prompt.webp">
+      </div>
+    </model-viewer>  
+    </div><details class="tools" open><summary>Model controls</summary><fieldset id="controls" disabled>
+      <legend>Model controls</legend>
+      <div><strong>Colour</strong><button data-colour="V1">V1</button><button data-colour="V2">V2</button></div>
+      <div><strong>Animation</strong><button data-motion="Idle">Idle</button><button data-motion="Move">Exploded</button><button data-motion="Rotate">Projection position</button><button id="pause">Pause</button></div>
+      <div><strong>Features</strong><button data-part="1">Screen</button><button data-part="2">Projector lens</button><button data-part="3">Light module</button></div>
+    <div><strong>View</strong><button data-view="Front">Front view</button><button data-view="Side">Side view</button><button data-view="Top">Top view</button><button data-view="3D">3D view</button></div>
+      <button id="launch-ar" hidden>View in your space</button>
+    </fieldset>
+    </details></section>
+    <article><p class="type">Projector + Lamp</p><h1>Sky Corner</h1>
+    <p class="intro">Bring the night sky indoors. An angular tabletop projector pairs overhead stargazing with soft light for the end of the day.</p>
+    <div class="order"><p><strong>Colour</strong> &nbsp; <span id="finish">V1</span></p>
+    <div class="finishes"><button data-finish="V1" aria-pressed="true">V1</button><button data-finish="V2" aria-pressed="false">V2</button></div>
+    <button id="add" type="button" aria-live="polite">Add to cart</button></div>
+    <details id="details" open><summary>Product details</summary><p>A multi-angle base lets you tilt the projector into position. Explore the screen, projector lens and light module in the interactive model.</p></details>
+    <details><summary>Design</summary><p>Designed by Mohamed Ishaq at Temasek Polytechnic as a student product concept for The North Face.</p></details>
+    </article></div></main><footer>Sky Corner &nbsp; / &nbsp; Student design concept</footer>
+    <dialog id="basket"><h2>Your cart</h2><p id="contents"></p><button id="close-cart">Continue exploring</button></dialog>
+    <script src="shop.js" defer></script><script src="script.js"></script>
+    <!-- Loads <model-viewer> for browsers: -->
+    <script type="module" src="model-viewer.min.js"></script>
+  </body>
+</html>
